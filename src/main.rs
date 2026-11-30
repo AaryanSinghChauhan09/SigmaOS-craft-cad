@@ -10,7 +10,7 @@ use std::env;
 use std::path::PathBuf;
 use std::process::{exit, Command};
 
-const CANDIDATES: &[&str] = &["freecad","librecad","solvespace"];
+const CANDIDATES: &[&str] = &["freecad", "librecad", "solvespace"];
 
 #[derive(Parser)]
 #[command(name = "sigmaos-craft-cad", about = "Craft CAD for SigmaOS")]
@@ -60,7 +60,10 @@ fn main() {
         Commands::Status => match pick(None) {
             Some(p) => println!("sigmaos-craft-cad: ready — using {}", p.display()),
             None => {
-                eprintln!("sigmaos-craft-cad: no backing application found; install one of: {}", CANDIDATES.join(", "));
+                eprintln!(
+                    "sigmaos-craft-cad: no backing application found; install one of: {}",
+                    CANDIDATES.join(", ")
+                );
                 exit(1);
             }
         },
