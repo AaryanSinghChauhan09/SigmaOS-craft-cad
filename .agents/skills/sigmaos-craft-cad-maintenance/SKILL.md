@@ -1,6 +1,6 @@
 ---
 name: sigmaos-craft-cad-maintenance
-description: Maintain SigmaOS-craft-cad (system): Craft CAD drafting and engineering studio for SigmaOS
+description: "Maintain SigmaOS-craft-cad (system): Craft CAD drafting and engineering studio for SigmaOS"
 ---
 
 # SigmaOS-craft-cad Maintenance & Parity Skill
