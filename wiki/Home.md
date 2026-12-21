@@ -4,7 +4,7 @@ Craft CAD drafting and engineering studio for SigmaOS
 
 ## Overview
 
-`SigmaOS-craft-cad` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-craft-cad` — Craft CAD drafting and engineering studio for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, tested code, and SigmaOS identity only.
 
