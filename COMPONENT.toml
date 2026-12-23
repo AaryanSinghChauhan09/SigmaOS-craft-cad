@@ -3,6 +3,7 @@ name = "SigmaOS-craft-cad"
 version = "0.1.0"
 category = "craft"
 description = "Craft CAD drafting and engineering studio for SigmaOS"
+license = "GPL-3.0-or-later"
 
 [consolidation]
 status = "consolidated"
