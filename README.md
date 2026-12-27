@@ -1,7 +1,7 @@
 # SigmaOS-craft-cad
 
 - **Description:** Craft CAD drafting and engineering studio for SigmaOS
-- **Language:** Rust · **Maturity:** Consolidated
+- **Language:** rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~182 non-empty LOC
 - **Tests:** inline/unit tests detected
 
